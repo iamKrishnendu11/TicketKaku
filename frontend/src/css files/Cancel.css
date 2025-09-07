@@ -1,0 +1,40 @@
+/* src/css files/Cancel.css */
+
+.cancel-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #fbeaea;
+}
+
+.cancel-box {
+  text-align: center;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.cancel-box h1 {
+  color: #d9534f;
+  margin-bottom: 20px;
+}
+
+.cancel-box p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.try-again-button {
+  background-color: #d9534f;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.try-again-button:hover {
+  background-color: #c9302c;
+}

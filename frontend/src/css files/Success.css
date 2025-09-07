@@ -1,0 +1,68 @@
+/* Success Page Styles */
+
+.success-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #e9fbe9;
+  padding: 20px;
+}
+
+.success-box {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  border: 2px solid #28a745;
+}
+
+.success-box h1 {
+  color: #28a745;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.success-box p {
+  font-size: 16px;
+  margin: 8px 0;
+  color: #333;
+}
+
+.success-box .ticket-info {
+  text-align: left;
+  margin-top: 20px;
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+}
+
+.ticket-info p {
+  margin: 6px 0;
+}
+
+.ticket-label {
+  font-weight: bold;
+  color: #555;
+}
+
+.ticket-value {
+  color: #000;
+}
+
+.back-button {
+  margin-top: 25px;
+  padding: 10px 20px;
+  background-color: #28a745;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  background-color: #218838;
+}

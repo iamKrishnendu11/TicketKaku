@@ -1,0 +1,32 @@
+.ticket-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  background-color: #f7f7f7;
+}
+
+.ticket {
+  text-align: left;
+  margin: 20px 0;
+  font-size: 16px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px dashed #aaa;
+}
+
+.ticket p {
+  margin: 5px 0;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
